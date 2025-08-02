@@ -5,7 +5,7 @@ It consists of three separate applications:
 
 ---
 
-## 📘 Applications
+##  Applications
 
 ### 1. Grade Calculator
 - Prompts the user to enter a numerical grade (0–100).
@@ -31,7 +31,7 @@ It consists of three separate applications:
 
 ---
 
-## 🛠️ How to Run
+##  How to Run
 1. Clone the repo:
    ```bash
    git clonehttps://github.com/brightosei059/dcit318-assignment.1-11312312.git
@@ -43,7 +43,7 @@ It consists of three separate applications:
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 dcit318-assignment1-11312312/
@@ -56,7 +56,7 @@ dcit318-assignment1-11312312/
 
 ---
 
-## 👤 Author
+##  Author
 - **Name**: Bright Osei
 - **Student ID**: 11312312
 - **Course**: DCIT 318 - Programming II
